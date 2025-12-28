@@ -1,0 +1,446 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>CV - Dr. Ahmed Esmat</title>
+    <!-- Tailwind CSS -->
+    <script src="https://cdn.tailwindcss.com"></script>
+    <!-- Fonts -->
+    <link href="https://fonts.googleapis.com/css2?family=Cairo:wght@300;400;600;700&family=Roboto:wght@300;400;500;700&display=swap" rel="stylesheet">
+    <!-- Icons -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    
+    <script>
+        tailwind.config = {
+            theme: {
+                extend: {
+                    colors: {
+                        primary: '#0f766e', // Teal 700
+                        secondary: '#111827', // Gray 900
+                        accent: '#0d9488', // Teal 600
+                    },
+                    fontFamily: {
+                        ar: ['Cairo', 'sans-serif'],
+                        en: ['Roboto', 'sans-serif'],
+                    }
+                }
+            }
+        }
+    </script>
+    <style>
+        @media print {
+            .no-print { display: none !important; }
+            body { background: white; color: black; }
+            a { text-decoration: none; color: black; }
+            .shadow-lg { box-shadow: none !important; }
+            .print-break { page-break-inside: avoid; }
+        }
+        .glass-effect {
+            background: rgba(255, 255, 255, 0.95);
+            backdrop-filter: blur(10px);
+        }
+    </style>
+</head>
+<body class="bg-gray-100 font-ar text-gray-800 transition-all duration-300">
+
+    <!-- Control Panel (Hidden in Print) -->
+    <div class="fixed top-4 right-4 z-50 flex gap-2 no-print">
+        <button onclick="toggleLang('ar')" class="bg-white text-primary px-4 py-2 rounded-lg shadow hover:bg-gray-50 font-bold border border-gray-200 transition">عربي</button>
+        <button onclick="toggleLang('en')" class="bg-white text-primary px-4 py-2 rounded-lg shadow hover:bg-gray-50 font-bold border border-gray-200 transition">English</button>
+        <button onclick="window.print()" class="bg-primary text-white px-4 py-2 rounded-lg shadow hover:bg-accent font-bold transition">
+            <i class="fas fa-file-pdf ms-1"></i> PDF / طباعة
+        </button>
+    </div>
+
+    <!-- WhatsApp Floating Button -->
+    <a href="https://iwtsp.com/96550655733" target="_blank" class="fixed bottom-6 right-6 z-50 bg-green-500 text-white p-4 rounded-full shadow-lg hover:bg-green-600 transition transform hover:scale-110 no-print flex items-center justify-center">
+        <i class="fab fa-whatsapp text-3xl"></i>
+    </a>
+
+    <!-- Main Container -->
+    <main class="max-w-5xl mx-auto my-8 bg-white shadow-2xl rounded-xl overflow-hidden print:shadow-none print:m-0 print:w-full">
+        
+        <!-- Header / Hero Section -->
+        <header class="bg-secondary text-white p-8 relative overflow-hidden">
+            <div class="absolute top-0 left-0 w-full h-full opacity-10 bg-[url('https://www.transparenttextures.com/patterns/medical-icons.png')]"></div>
+            
+            <div class="relative z-10 flex flex-col md:flex-row items-center gap-8">
+                <!-- Profile Image -->
+                <div class="w-40 h-40 flex-shrink-0 border-4 border-accent rounded-full overflow-hidden bg-white shadow-lg">
+                    <img src="https://i.postimg.cc/RZJdZF81/dr-ahmed-essmat-pharmacist.png" alt="Dr. Ahmed Esmat" class="w-full h-full object-cover">
+                </div>
+                
+                <!-- Info -->
+                <div class="text-center md:text-start flex-grow">
+                    <h1 class="text-3xl md:text-4xl font-bold mb-2" id="name">أحمد عصمت مسعد الأمير</h1>
+                    <h2 class="text-xl md:text-2xl text-accent font-semibold mb-4" id="title">صيدلي ومدير فرع | خبير إدارة صيدلانية</h2>
+                    
+                    <div class="flex flex-wrap justify-center md:justify-start gap-4 text-sm md:text-base text-gray-300">
+                        <span class="flex items-center gap-2"><i class="fas fa-phone-alt"></i> 50655733</span>
+                        <span class="flex items-center gap-2"><i class="fas fa-envelope"></i> Ahmedesmatkw@yahoo.com</span>
+                        <span class="flex items-center gap-2"><i class="fas fa-map-marker-alt"></i> <span id="location">الكويت، السالمية، قطعة 12، شارع مساعد العازمي</span></span>
+                    </div>
+                </div>
+            </div>
+        </header>
+
+        <div class="flex flex-col md:flex-row">
+            
+            <!-- Left Column (Sidebar) -->
+            <aside class="w-full md:w-1/3 bg-gray-50 p-6 border-l border-gray-200 print:w-1/3 print:bg-gray-50">
+                
+                <!-- Contact/Details -->
+                <div class="mb-8 print-break">
+                    <h3 class="text-lg font-bold text-primary border-b-2 border-primary pb-2 mb-4 uppercase tracking-wide title-personal">البيانات الشخصية</h3>
+                    <ul class="space-y-3 text-sm">
+                        <li><strong class="label-dob">تاريخ الميلاد:</strong> 01/02/1985</li>
+                        <li><strong class="label-nat">الجنسية:</strong> مصري</li>
+                        <li><strong class="label-status">الحالة الاجتماعية:</strong> متزوج</li>
+                    </ul>
+                </div>
+
+                <!-- Technical Skills -->
+                <div class="mb-8 print-break">
+                    <h3 class="text-lg font-bold text-primary border-b-2 border-primary pb-2 mb-4 uppercase tracking-wide title-tech">المهارات التقنية</h3>
+                    <div class="flex flex-wrap gap-2">
+                        <span class="px-3 py-1 bg-white border border-gray-300 rounded text-sm font-semibold">Microsoft Office (Excel/Word)</span>
+                        <span class="px-3 py-1 bg-white border border-gray-300 rounded text-sm font-semibold">ATS Optimization</span>
+                        <span class="px-3 py-1 bg-white border border-gray-300 rounded text-sm font-semibold">Web Design (HTML/CSS)</span>
+                        <span class="px-3 py-1 bg-white border border-gray-300 rounded text-sm font-semibold">AI Tools & Prompts</span>
+                        <span class="px-3 py-1 bg-white border border-gray-300 rounded text-sm font-semibold">Graphic Design Basics</span>
+                    </div>
+                </div>
+
+                <!-- Soft Skills -->
+                <div class="mb-8 print-break">
+                    <h3 class="text-lg font-bold text-primary border-b-2 border-primary pb-2 mb-4 uppercase tracking-wide title-soft">المهارات الشخصية</h3>
+                    <ul class="space-y-2 text-sm list-disc list-inside text-gray-700 soft-skills-list">
+                        <li>إدارة الوقت بفعالية</li>
+                        <li>العمل الجماعي والقيادة</li>
+                        <li>التواصل الفعال وخدمة العملاء</li>
+                        <li>الدقة والالتزام بالمواعيد</li>
+                        <li>تحقيق مستهدفات المبيعات</li>
+                    </ul>
+                </div>
+
+                <!-- Languages -->
+                <div class="mb-8 print-break">
+                    <h3 class="text-lg font-bold text-primary border-b-2 border-primary pb-2 mb-4 uppercase tracking-wide title-lang">اللغات</h3>
+                    <div class="space-y-3 text-sm">
+                        <div class="flex justify-between">
+                            <span class="lang-ar">العربية (اللغة الأم)</span>
+                            <div class="w-24 bg-gray-200 rounded h-2 mt-1.5"><div class="bg-primary h-2 rounded w-full"></div></div>
+                        </div>
+                        <div class="flex justify-between">
+                            <span class="lang-en">الإنجليزية (جيد جداً)</span>
+                            <div class="w-24 bg-gray-200 rounded h-2 mt-1.5"><div class="bg-primary h-2 rounded w-[85%]"></div></div>
+                        </div>
+                        <div class="flex justify-between">
+                            <span class="lang-de">الألمانية (أساسيات)</span>
+                            <div class="w-24 bg-gray-200 rounded h-2 mt-1.5"><div class="bg-primary h-2 rounded w-[30%]"></div></div>
+                        </div>
+                    </div>
+                </div>
+            </aside>
+
+            <!-- Right Column (Main Content) -->
+            <section class="w-full md:w-2/3 p-8 print:w-2/3">
+                
+                <!-- Summary -->
+                <div class="mb-8 print-break">
+                    <h3 class="text-xl font-bold text-secondary mb-3 flex items-center gap-2">
+                        <i class="fas fa-user-tie text-primary"></i> <span class="title-summary">الملخص المهني</span>
+                    </h3>
+                    <p class="text-gray-700 leading-relaxed text-justify summary-text">
+                        صيدلي محترف ومدير فرع بخبرة تزيد عن 15 عاماً في كبرى المجموعات الصيدلانية في المملكة العربية السعودية ومصر والكويت. أمتلك سجلاً حافلاً في إدارة الصيدليات، زيادة المبيعات، وتقديم الاستشارات الدوائية. أتميز بالجمع بين الخبرة الطبية العميقة والمهارات التقنية الحديثة (الذكاء الاصطناعي وتصميم المواقع)، مما يمكنني من تحسين العمليات التشغيلية وخدمة العملاء بشكل مبتكر.
+                    </p>
+                </div>
+
+                <!-- Experience -->
+                <div class="mb-8">
+                    <h3 class="text-xl font-bold text-secondary mb-6 flex items-center gap-2 border-b pb-2">
+                        <i class="fas fa-briefcase text-primary"></i> <span class="title-exp">الخبرة العملية</span>
+                    </h3>
+
+                    <!-- Job 1 -->
+                    <div class="mb-6 relative border-r-2 border-gray-200 pr-4 mr-1 exp-item-1">
+                        <div class="absolute -right-[9px] top-0 w-4 h-4 rounded-full bg-primary"></div>
+                        <h4 class="text-lg font-bold text-gray-800">صيدلي مسؤول</h4>
+                        <div class="text-primary font-semibold text-sm mb-1">صيدليات بوتس & صيدلية الدواء - الكويت (السالمية)</div>
+                        <div class="text-gray-500 text-xs mb-2"><i class="far fa-calendar-alt"></i> 2022 - 11/2025</div>
+                        <p class="text-gray-600 text-sm">إدارة العمليات اليومية للصيدلية، تقديم المشورة للمرضى، وإدارة المخزون لضمان توافر الأدوية الأساسية. تحقيق أهداف المبيعات والمحافظة على معايير الجودة العالية.</p>
+                    </div>
+
+                    <!-- Job 2 -->
+                    <div class="mb-6 relative border-r-2 border-gray-200 pr-4 mr-1 exp-item-2">
+                        <div class="absolute -right-[9px] top-0 w-4 h-4 rounded-full bg-gray-300"></div>
+                        <h4 class="text-lg font-bold text-gray-800">أخصائي مركز اتصال طبي</h4>
+                        <div class="text-primary font-semibold text-sm mb-1">خدمة العملاء الطبية - مصر (المعادي / القرية الذكية)</div>
+                        <div class="text-gray-500 text-xs mb-2"><i class="far fa-calendar-alt"></i> 2020 - 2021</div>
+                        <p class="text-gray-600 text-sm">العمل في الخطوط الأمامية خلال جائحة كورونا، تقديم الدعم الطبي الهاتفي، وإدارة استفسارات المرضى والعملاء بكفاءة عالية تحت ضغط العمل.</p>
+                    </div>
+
+                    <!-- Job 3 -->
+                    <div class="mb-6 relative border-r-2 border-gray-200 pr-4 mr-1 exp-item-3">
+                        <div class="absolute -right-[9px] top-0 w-4 h-4 rounded-full bg-gray-300"></div>
+                        <h4 class="text-lg font-bold text-gray-800">مدير فرع / صيدلي</h4>
+                        <div class="text-primary font-semibold text-sm mb-1">مجموعة صيدليات الدواء - السعودية (الخبر & تبوك)</div>
+                        <div class="text-gray-500 text-xs mb-2"><i class="far fa-calendar-alt"></i> 2009 - 2020</div>
+                        <p class="text-gray-600 text-sm">مسيرة مهنية تمتد لـ 11 عاماً، بدأت كصيدلي ثم ترقيت لمدير فرع. مسؤول عن إدارة طاقم العمل، المبيعات، الطلبيات، وتطبيق سياسات الشركة. نجحت في زيادة مبيعات الفروع التي أدرتها وتحسين رضا العملاء.</p>
+                    </div>
+                </div>
+
+                <!-- Education -->
+                <div class="mb-8 print-break">
+                    <h3 class="text-xl font-bold text-secondary mb-6 flex items-center gap-2 border-b pb-2">
+                        <i class="fas fa-graduation-cap text-primary"></i> <span class="title-edu">التعليم والمؤهلات</span>
+                    </h3>
+                    
+                    <div class="mb-4">
+                        <div class="flex justify-between items-start">
+                            <div>
+                                <h4 class="font-bold text-gray-800 edu-1-title">دبلومة الكيمياء الحيوية</h4>
+                                <div class="text-sm text-gray-600 edu-1-uni">جامعة دمياط، مصر</div>
+                            </div>
+                            <span class="bg-primary text-white text-xs px-2 py-1 rounded edu-1-grade">امتياز</span>
+                        </div>
+                        <div class="text-xs text-gray-500 mt-1">2022</div>
+                    </div>
+
+                    <div class="mb-4">
+                        <div class="flex justify-between items-start">
+                            <div>
+                                <h4 class="font-bold text-gray-800 edu-2-title">بكالوريوس العلوم الصيدلانية</h4>
+                                <div class="text-sm text-gray-600 edu-2-uni">جامعة الأزهر الشريف، القاهرة</div>
+                            </div>
+                            <span class="bg-primary text-white text-xs px-2 py-1 rounded edu-2-grade">جيد جداً</span>
+                        </div>
+                        <div class="text-xs text-gray-500 mt-1">2007</div>
+                    </div>
+                </div>
+
+                <!-- Courses -->
+                <div class="mb-8 print-break">
+                    <h3 class="text-xl font-bold text-secondary mb-4 flex items-center gap-2 border-b pb-2">
+                        <i class="fas fa-certificate text-primary"></i> <span class="title-cert">الدورات التدريبية</span>
+                    </h3>
+                    <ul class="list-none space-y-2">
+                        <li class="flex items-start gap-2 text-sm text-gray-700">
+                            <i class="fas fa-check-circle text-accent mt-1"></i>
+                            <div>
+                                <strong class="cert-1-title">دورة رعاية العملاء وزيادة المبيعات</strong>
+                                <p class="text-xs text-gray-500 cert-1-desc">المملكة العربية السعودية - المدرب وسيم مجدي (2019)</p>
+                            </div>
+                        </li>
+                    </ul>
+                </div>
+
+            </section>
+        </div>
+        
+        <!-- Footer -->
+        <footer class="bg-secondary text-white p-4 text-center text-sm print:hidden">
+            <p>&copy; 2025 Dr. Ahmed Esmat - Professional Portfolio</p>
+        </footer>
+    </main>
+
+    <!-- Content Data Objects -->
+    <script>
+        const content = {
+            ar: {
+                dir: 'rtl',
+                font: 'font-ar',
+                name: 'أحمد عصمت مسعد الأمير',
+                title: 'صيدلي ومدير فرع | خبير إدارة صيدلانية',
+                location: 'الكويت، السالمية، قطعة 12، شارع مساعد العازمي',
+                headings: {
+                    personal: 'البيانات الشخصية',
+                    tech: 'المهارات التقنية',
+                    soft: 'المهارات الشخصية',
+                    lang: 'اللغات',
+                    summary: 'الملخص المهني',
+                    exp: 'الخبرة العملية',
+                    edu: 'التعليم والمؤهلات',
+                    cert: 'الدورات التدريبية'
+                },
+                labels: {
+                    dob: 'تاريخ الميلاد:',
+                    nat: 'الجنسية:',
+                    status: 'الحالة الاجتماعية:'
+                },
+                summaryText: 'صيدلي محترف ومدير فرع بخبرة تزيد عن 15 عاماً في كبرى المجموعات الصيدلانية في المملكة العربية السعودية ومصر والكويت. أمتلك سجلاً حافلاً في إدارة الصيدليات، زيادة المبيعات، وتقديم الاستشارات الدوائية. أتميز بالجمع بين الخبرة الطبية العميقة والمهارات التقنية الحديثة (الذكاء الاصطناعي وتصميم المواقع)، مما يمكنني من تحسين العمليات التشغيلية وخدمة العملاء بشكل مبتكر.',
+                softSkills: [
+                    'إدارة الوقت بفعالية', 'العمل الجماعي والقيادة', 'التواصل الفعال وخدمة العملاء', 'الدقة والالتزام بالمواعيد', 'تحقيق مستهدفات المبيعات'
+                ],
+                exp: [
+                    {
+                        role: 'صيدلي مسؤول',
+                        comp: 'صيدليات بوتس & صيدلية الدواء - الكويت (السالمية)',
+                        desc: 'إدارة العمليات اليومية للصيدلية، تقديم المشورة للمرضى، وإدارة المخزون لضمان توافر الأدوية الأساسية. تحقيق أهداف المبيعات والمحافظة على معايير الجودة العالية.'
+                    },
+                    {
+                        role: 'أخصائي مركز اتصال طبي',
+                        comp: 'خدمة العملاء الطبية - مصر (المعادي / القرية الذكية)',
+                        desc: 'العمل في الخطوط الأمامية خلال جائحة كورونا، تقديم الدعم الطبي الهاتفي، وإدارة استفسارات المرضى والعملاء بكفاءة عالية تحت ضغط العمل.'
+                    },
+                    {
+                        role: 'مدير فرع / صيدلي',
+                        comp: 'مجموعة صيدليات الدواء - السعودية (الخبر & تبوك)',
+                        desc: 'مسيرة مهنية تمتد لـ 11 عاماً، بدأت كصيدلي ثم ترقيت لمدير فرع. مسؤول عن إدارة طاقم العمل، المبيعات، الطلبيات، وتطبيق سياسات الشركة. نجحت في زيادة مبيعات الفروع التي أدرتها وتحسين رضا العملاء.'
+                    }
+                ],
+                edu: [
+                    { title: 'دبلومة الكيمياء الحيوية', uni: 'جامعة دمياط، مصر', grade: 'امتياز' },
+                    { title: 'بكالوريوس العلوم الصيدلانية', uni: 'جامعة الأزهر الشريف، القاهرة', grade: 'جيد جداً' }
+                ],
+                cert: { title: 'دورة رعاية العملاء وزيادة المبيعات', desc: 'المملكة العربية السعودية - المدرب وسيم مجدي (2019)' },
+                langList: ['العربية (اللغة الأم)', 'الإنجليزية (جيد جداً)', 'الألمانية (أساسيات)'],
+                personalData: ['01/02/1985', 'مصري', 'متزوج']
+            },
+            en: {
+                dir: 'ltr',
+                font: 'font-en',
+                name: 'Ahmed Esmat Mossad El-Amir',
+                title: 'Pharmacist & Branch Manager | Pharmacy Management Expert',
+                location: 'Kuwait, Salmiya, Block 12, Musaed Al-Azmi St.',
+                headings: {
+                    personal: 'Personal Details',
+                    tech: 'Technical Skills',
+                    soft: 'Soft Skills',
+                    lang: 'Languages',
+                    summary: 'Professional Summary',
+                    exp: 'Work Experience',
+                    edu: 'Education',
+                    cert: 'Certifications'
+                },
+                labels: {
+                    dob: 'Date of Birth:',
+                    nat: 'Nationality:',
+                    status: 'Marital Status:'
+                },
+                summaryText: 'Professional Pharmacist and Branch Manager with over 15 years of experience in major pharmacy groups across KSA, Egypt, and Kuwait. Proven track record in pharmacy operations, sales growth, and patient counseling. Unique blend of deep medical expertise and modern technical skills (AI & Web Design), enabling innovative operational improvements and superior customer service.',
+                softSkills: [
+                    'Effective Time Management', 'Teamwork & Leadership', 'Communication & Customer Care', 'Accuracy & Punctuality', 'Sales Target Achievement'
+                ],
+                exp: [
+                    {
+                        role: 'Pharmacist In-Charge',
+                        comp: 'Boots Pharmacy & Al-Dawaa Pharmacy - Kuwait (Salmiya)',
+                        desc: 'Managing daily pharmacy operations, patient counseling, and inventory control. Achieving sales targets and maintaining high quality standards.'
+                    },
+                    {
+                        role: 'Medical Call Center Specialist',
+                        comp: 'Medical Customer Service - Egypt (Maadi / Smart Village)',
+                        desc: 'Front-line medical support during the COVID pandemic. Managed patient inquiries and customer service with high efficiency under pressure.'
+                    },
+                    {
+                        role: 'Branch Manager / Pharmacist',
+                        comp: 'Al-Dawaa Medical Services - KSA (Al-Khobar & Tabuk)',
+                        desc: '11-year career progression from Pharmacist to Branch Manager. Responsible for staff management, sales, ordering, and policy implementation. Successfully increased branch sales and improved customer satisfaction.'
+                    }
+                ],
+                edu: [
+                    { title: 'Biochemistry Diploma', uni: 'Damietta University, Egypt', grade: 'Excellent' },
+                    { title: 'B.Sc. in Pharmaceutical Sciences', uni: 'Al-Azhar University, Cairo', grade: 'Very Good' }
+                ],
+                cert: { title: 'Customer Care & Sales Growth Course', desc: 'KSA - Trainer Waseem Magdy (2019)' },
+                langList: ['Arabic (Native)', 'English (Very Good)', 'German (Basic)'],
+                personalData: ['01/02/1985', 'Egyptian', 'Married']
+            }
+        };
+
+        function toggleLang(lang) {
+            const data = content[lang];
+            const html = document.querySelector('html');
+            const body = document.querySelector('body');
+            
+            // Set Direction and Font
+            html.setAttribute('dir', data.dir);
+            html.setAttribute('lang', lang);
+            body.className = `bg-gray-100 text-gray-800 transition-all duration-300 ${data.font}`;
+
+            // Update Header
+            document.getElementById('name').textContent = data.name;
+            document.getElementById('title').textContent = data.title;
+            document.getElementById('location').textContent = data.location;
+
+            // Update Headings
+            document.querySelector('.title-personal').textContent = data.headings.personal;
+            document.querySelector('.title-tech').textContent = data.headings.tech;
+            document.querySelector('.title-soft').textContent = data.headings.soft;
+            document.querySelector('.title-lang').textContent = data.headings.lang;
+            document.querySelector('.title-summary').textContent = data.headings.summary;
+            document.querySelector('.title-exp').textContent = data.headings.exp;
+            document.querySelector('.title-edu').textContent = data.headings.edu;
+            document.querySelector('.title-cert').textContent = data.headings.cert;
+
+            // Update Personal Labels & Data
+            document.querySelector('.label-dob').textContent = data.labels.dob;
+            document.querySelector('.label-nat').textContent = data.labels.nat;
+            document.querySelector('.label-status').textContent = data.labels.status;
+            
+            // Update Lists (reconstruct purely for simplicity)
+            const softList = document.querySelector('.soft-skills-list');
+            softList.innerHTML = data.softSkills.map(skill => `<li>${skill}</li>`).join('');
+
+            document.querySelector('.summary-text').textContent = data.summaryText;
+
+            // Update Exp
+            const expContainer = document.querySelector('.exp-item-1');
+            expContainer.querySelector('h4').textContent = data.exp[0].role;
+            expContainer.querySelector('.text-primary').textContent = data.exp[0].comp;
+            expContainer.querySelector('p').textContent = data.exp[0].desc;
+
+            const expContainer2 = document.querySelector('.exp-item-2');
+            expContainer2.querySelector('h4').textContent = data.exp[1].role;
+            expContainer2.querySelector('.text-primary').textContent = data.exp[1].comp;
+            expContainer2.querySelector('p').textContent = data.exp[1].desc;
+
+            const expContainer3 = document.querySelector('.exp-item-3');
+            expContainer3.querySelector('h4').textContent = data.exp[2].role;
+            expContainer3.querySelector('.text-primary').textContent = data.exp[2].comp;
+            expContainer3.querySelector('p').textContent = data.exp[2].desc;
+
+            // Update Edu
+            document.querySelector('.edu-1-title').textContent = data.edu[0].title;
+            document.querySelector('.edu-1-uni').textContent = data.edu[0].uni;
+            document.querySelector('.edu-1-grade').textContent = data.edu[0].grade;
+
+            document.querySelector('.edu-2-title').textContent = data.edu[1].title;
+            document.querySelector('.edu-2-uni').textContent = data.edu[1].uni;
+            document.querySelector('.edu-2-grade').textContent = data.edu[1].grade;
+
+            // Update Cert
+            document.querySelector('.cert-1-title').textContent = data.cert.title;
+            document.querySelector('.cert-1-desc').textContent = data.cert.desc;
+
+            // Update Lang
+            document.querySelector('.lang-ar').textContent = data.langList[0];
+            document.querySelector('.lang-en').textContent = data.langList[1];
+            document.querySelector('.lang-de').textContent = data.langList[2];
+
+            // Update Styles for LTR/RTL specific padding
+            if (lang === 'en') {
+                document.querySelectorAll('.border-r-2').forEach(el => {
+                    el.classList.remove('border-r-2', 'pr-4', 'mr-1');
+                    el.classList.add('border-l-2', 'pl-4', 'ml-1');
+                });
+                document.querySelectorAll('.absolute.-right-\\[9px\\]').forEach(el => {
+                    el.classList.remove('-right-[9px]');
+                    el.classList.add('-left-[9px]');
+                });
+            } else {
+                document.querySelectorAll('.border-l-2').forEach(el => {
+                    el.classList.remove('border-l-2', 'pl-4', 'ml-1');
+                    el.classList.add('border-r-2', 'pr-4', 'mr-1');
+                });
+                document.querySelectorAll('.absolute.-left-\\[9px\\]').forEach(el => {
+                    el.classList.remove('-left-[9px]');
+                    el.classList.add('-right-[9px]');
+                });
+            }
+        }
+    </script>
+</body>
+</html>
